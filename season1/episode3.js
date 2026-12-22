@@ -4,9 +4,9 @@
 // 1 2 3 4
 
 for(let i =1;i<=4;i++){
-    let row ="";
-    for (let j=1;j<4-i;j++){
-        row = row + (j+1);
+    let pattern = "";
+    for(let j=1;j<=i;j++){
+        pattern += j + " ";
     }
-    console.log(row);
+    console.log(pattern);
 }
